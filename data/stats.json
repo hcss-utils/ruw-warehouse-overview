@@ -1,77 +1,212 @@
 {
-  "generated_at": "2026-12-28T15:14:56.899267+00:00",
+  "generated_at": "2026-12-29T14:18:54.618369+00:00",
   "sources": [
     {
       "database": "vk",
-      "num_docs": 302383,
-      "last_updated": "2026-12-28",
+      "num_docs": 303495,
+      "last_updated": "2026-12-29",
       "languages": "RU",
-      "num_chunks": 303022,
+      "num_chunks": 304134,
       "relevant_chunks": 34374,
       "relevant_pct": 11.3
     },
     {
+      "database": "bluesky",
+      "num_docs": 71074,
+      "last_updated": "2026-12-29",
+      "languages": "CS/DE/EN/FR/HE/NL/PL/RU/SV/UK",
+      "num_chunks": 69626,
+      "relevant_chunks": 9966,
+      "relevant_pct": 14.3
+    },
+    {
+      "database": "defence_ua",
+      "num_docs": 5001,
+      "last_updated": "2026-12-29",
+      "languages": "EN",
+      "num_chunks": 5033,
+      "relevant_chunks": 1200,
+      "relevant_pct": 23.8
+    },
+    {
       "database": "telegram_War correspondent",
-      "num_docs": 346941,
-      "last_updated": "2026-12-27",
+      "num_docs": 347371,
+      "last_updated": "2026-12-28",
       "languages": "RU/UK",
-      "num_chunks": 349613,
+      "num_chunks": 350043,
       "relevant_chunks": 52288,
-      "relevant_pct": 15.0
+      "relevant_pct": 14.9
     },
     {
       "database": "telegram_Propagandist",
-      "num_docs": 340095,
-      "last_updated": "2026-12-27",
+      "num_docs": 340195,
+      "last_updated": "2026-12-28",
       "languages": "RU",
-      "num_chunks": 340095,
+      "num_chunks": 340195,
       "relevant_chunks": 21686,
       "relevant_pct": 6.4
     },
     {
-      "database": "telegram_aggregator",
-      "num_docs": 251153,
-      "last_updated": "2026-12-27",
+      "database": "telegram_Official",
+      "num_docs": 253228,
+      "last_updated": "2026-12-28",
       "languages": "RU/UK",
-      "num_chunks": 251208,
+      "num_chunks": 253862,
+      "relevant_chunks": 16837,
+      "relevant_pct": 6.6
+    },
+    {
+      "database": "telegram_aggregator",
+      "num_docs": 251500,
+      "last_updated": "2026-12-28",
+      "languages": "RU/UK",
+      "num_chunks": 251555,
       "relevant_chunks": 8356,
       "relevant_pct": 3.3
     },
     {
       "database": "telegram_voenkor-milblogger",
-      "num_docs": 88205,
-      "last_updated": "2026-12-27",
+      "num_docs": 88403,
+      "last_updated": "2026-12-28",
       "languages": "RU/UK",
-      "num_chunks": 88269,
+      "num_chunks": 88467,
       "relevant_chunks": 5243,
       "relevant_pct": 5.9
     },
     {
-      "database": "bluesky",
-      "num_docs": 70980,
+      "database": "telegram_analytics",
+      "num_docs": 53011,
+      "last_updated": "2026-12-28",
+      "languages": "RU/UK",
+      "num_chunks": 53011,
+      "relevant_chunks": 705,
+      "relevant_pct": 1.3
+    },
+    {
+      "database": "telegram_journalist",
+      "num_docs": 35017,
+      "last_updated": "2026-12-28",
+      "languages": "RU/UK",
+      "num_chunks": 35017,
+      "relevant_chunks": 1316,
+      "relevant_pct": 3.8
+    },
+    {
+      "database": "telegram_propagandist-tv",
+      "num_docs": 21219,
+      "last_updated": "2026-12-28",
+      "languages": "RU",
+      "num_chunks": 21219,
+      "relevant_chunks": 1061,
+      "relevant_pct": 5.0
+    },
+    {
+      "database": "telegram_expert-military",
+      "num_docs": 12244,
+      "last_updated": "2026-12-28",
+      "languages": "UK",
+      "num_chunks": 12244,
+      "relevant_chunks": 267,
+      "relevant_pct": 2.2
+    },
+    {
+      "database": "telegram_voenkor-leaning",
+      "num_docs": 52997,
       "last_updated": "2026-12-27",
-      "languages": "CS/DE/EN/FR/HE/NL/PL/RU/SV/UK",
-      "num_chunks": 69533,
-      "relevant_chunks": 9966,
-      "relevant_pct": 14.3
+      "languages": "RU/UK",
+      "num_chunks": 53009,
+      "relevant_chunks": 2550,
+      "relevant_pct": 4.8
     },
     {
       "database": "telegram_government-official",
-      "num_docs": 39641,
+      "num_docs": 39690,
       "last_updated": "2026-12-27",
       "languages": "RU/UK",
-      "num_chunks": 39641,
+      "num_chunks": 39690,
       "relevant_chunks": 1381,
       "relevant_pct": 3.5
     },
     {
-      "database": "telegram_propagandist-tv",
-      "num_docs": 21168,
+      "database": "telegram_expert-political",
+      "num_docs": 25473,
       "last_updated": "2026-12-27",
       "languages": "RU",
-      "num_chunks": 21168,
-      "relevant_chunks": 1061,
-      "relevant_pct": 5.0
+      "num_chunks": 25486,
+      "relevant_chunks": 341,
+      "relevant_pct": 1.3
+    },
+    {
+      "database": "telegram_ukrainian-side",
+      "num_docs": 21198,
+      "last_updated": "2026-12-27",
+      "languages": "RU/UK",
+      "num_chunks": 21254,
+      "relevant_chunks": 1009,
+      "relevant_pct": 4.7
+    },
+    {
+      "database": "telegram_Professors & Opinion Leaders",
+      "num_docs": 11975,
+      "last_updated": "2026-12-27",
+      "languages": "RU",
+      "num_chunks": 11985,
+      "relevant_chunks": 392,
+      "relevant_pct": 3.3
+    },
+    {
+      "database": "telegram_anonymous-commentator",
+      "num_docs": 10838,
+      "last_updated": "2026-12-27",
+      "languages": "RU",
+      "num_chunks": 10838,
+      "relevant_chunks": 173,
+      "relevant_pct": 1.6
+    },
+    {
+      "database": "telegram_dprlnr-figure",
+      "num_docs": 8587,
+      "last_updated": "2026-12-27",
+      "languages": "UK",
+      "num_chunks": 8587,
+      "relevant_chunks": 218,
+      "relevant_pct": 2.5
+    },
+    {
+      "database": "telegram_official",
+      "num_docs": 7270,
+      "last_updated": "2026-12-27",
+      "languages": "RU/UK",
+      "num_chunks": 7270,
+      "relevant_chunks": 100,
+      "relevant_pct": 1.4
+    },
+    {
+      "database": "telegram_activist",
+      "num_docs": 4605,
+      "last_updated": "2026-12-27",
+      "languages": "RU",
+      "num_chunks": 4605,
+      "relevant_chunks": 104,
+      "relevant_pct": 2.3
+    },
+    {
+      "database": "telegram_public-figure",
+      "num_docs": 2765,
+      "last_updated": "2026-12-27",
+      "languages": "RU",
+      "num_chunks": 2765,
+      "relevant_chunks": 62,
+      "relevant_pct": 2.2
+    },
+    {
+      "database": "telegram_partisan",
+      "num_docs": 2085,
+      "last_updated": "2026-12-27",
+      "languages": "UK",
+      "num_chunks": 2085,
+      "relevant_chunks": 79,
+      "relevant_pct": 3.8
     },
     {
       "database": "isw",
@@ -83,148 +218,40 @@
       "relevant_pct": 66.7
     },
     {
-      "database": "telegram_Official",
-      "num_docs": 253159,
-      "last_updated": "2026-12-26",
-      "languages": "RU/UK",
-      "num_chunks": 253793,
-      "relevant_chunks": 16837,
-      "relevant_pct": 6.6
-    },
-    {
-      "database": "telegram_analytics",
-      "num_docs": 52919,
-      "last_updated": "2026-12-26",
-      "languages": "RU/UK",
-      "num_chunks": 52919,
-      "relevant_chunks": 705,
-      "relevant_pct": 1.3
-    },
-    {
-      "database": "telegram_voenkor-leaning",
-      "num_docs": 52881,
-      "last_updated": "2026-12-26",
-      "languages": "RU/UK",
-      "num_chunks": 52893,
-      "relevant_chunks": 2550,
-      "relevant_pct": 4.8
-    },
-    {
-      "database": "telegram_journalist",
-      "num_docs": 34909,
-      "last_updated": "2026-12-26",
-      "languages": "RU/UK",
-      "num_chunks": 34909,
-      "relevant_chunks": 1316,
-      "relevant_pct": 3.8
-    },
-    {
-      "database": "telegram_expert-political",
-      "num_docs": 25427,
-      "last_updated": "2026-12-26",
+      "database": "telegram_ukrainian-pro-russian",
+      "num_docs": 1342,
+      "last_updated": "2026-12-27",
       "languages": "RU",
-      "num_chunks": 25440,
-      "relevant_chunks": 341,
-      "relevant_pct": 1.3
+      "num_chunks": 1343,
+      "relevant_chunks": 5,
+      "relevant_pct": 0.4
     },
     {
-      "database": "telegram_ukrainian-side",
-      "num_docs": 21143,
-      "last_updated": "2026-12-26",
+      "database": "telegram_war-correspondent",
+      "num_docs": 592,
+      "last_updated": "2026-12-27",
       "languages": "RU/UK",
-      "num_chunks": 21199,
-      "relevant_chunks": 1009,
-      "relevant_pct": 4.8
-    },
-    {
-      "database": "telegram_expert-military",
-      "num_docs": 12222,
-      "last_updated": "2026-12-26",
-      "languages": "UK",
-      "num_chunks": 12222,
-      "relevant_chunks": 267,
-      "relevant_pct": 2.2
-    },
-    {
-      "database": "telegram_Professors & Opinion Leaders",
-      "num_docs": 11941,
-      "last_updated": "2026-12-26",
-      "languages": "RU",
-      "num_chunks": 11951,
-      "relevant_chunks": 392,
-      "relevant_pct": 3.3
-    },
-    {
-      "database": "telegram_anonymous-commentator",
-      "num_docs": 10818,
-      "last_updated": "2026-12-26",
-      "languages": "RU",
-      "num_chunks": 10818,
-      "relevant_chunks": 173,
-      "relevant_pct": 1.6
-    },
-    {
-      "database": "telegram_dprlnr-figure",
-      "num_docs": 8570,
-      "last_updated": "2026-12-26",
-      "languages": "UK",
-      "num_chunks": 8570,
-      "relevant_chunks": 218,
+      "num_chunks": 592,
+      "relevant_chunks": 15,
       "relevant_pct": 2.5
     },
     {
-      "database": "telegram_official",
-      "num_docs": 7265,
-      "last_updated": "2026-12-26",
-      "languages": "RU/UK",
-      "num_chunks": 7265,
-      "relevant_chunks": 100,
-      "relevant_pct": 1.4
-    },
-    {
-      "database": "defence_ua",
-      "num_docs": 4999,
-      "last_updated": "2026-12-26",
-      "languages": "EN",
-      "num_chunks": 5031,
-      "relevant_chunks": 1200,
-      "relevant_pct": 23.9
-    },
-    {
-      "database": "telegram_activist",
-      "num_docs": 4600,
-      "last_updated": "2026-12-26",
-      "languages": "RU",
-      "num_chunks": 4600,
-      "relevant_chunks": 104,
-      "relevant_pct": 2.3
+      "database": "machtfragen",
+      "num_docs": 358,
+      "last_updated": "2026-12-27",
+      "languages": "DE",
+      "num_chunks": 359,
+      "relevant_chunks": 315,
+      "relevant_pct": 87.7
     },
     {
       "database": "youtube",
-      "num_docs": 3455,
+      "num_docs": 3456,
       "last_updated": "2026-12-26",
       "languages": "EN/RU/UK",
-      "num_chunks": 9617,
+      "num_chunks": 9619,
       "relevant_chunks": 6166,
       "relevant_pct": 64.1
-    },
-    {
-      "database": "telegram_public-figure",
-      "num_docs": 2757,
-      "last_updated": "2026-12-26",
-      "languages": "RU",
-      "num_chunks": 2757,
-      "relevant_chunks": 62,
-      "relevant_pct": 2.2
-    },
-    {
-      "database": "telegram_partisan",
-      "num_docs": 2076,
-      "last_updated": "2026-12-26",
-      "languages": "UK",
-      "num_chunks": 2076,
-      "relevant_chunks": 79,
-      "relevant_pct": 3.8
     },
     {
       "database": "kremlin",
@@ -234,33 +261,6 @@
       "num_chunks": 2882,
       "relevant_chunks": 879,
       "relevant_pct": 30.5
-    },
-    {
-      "database": "telegram_ukrainian-pro-russian",
-      "num_docs": 1336,
-      "last_updated": "2026-12-26",
-      "languages": "RU",
-      "num_chunks": 1337,
-      "relevant_chunks": 5,
-      "relevant_pct": 0.4
-    },
-    {
-      "database": "machtfragen",
-      "num_docs": 357,
-      "last_updated": "2026-12-26",
-      "languages": "DE",
-      "num_chunks": 358,
-      "relevant_chunks": 315,
-      "relevant_pct": 88.0
-    },
-    {
-      "database": "telegram_war-correspondent",
-      "num_docs": 591,
-      "last_updated": "2026-12-25",
-      "languages": "RU/UK",
-      "num_chunks": 591,
-      "relevant_chunks": 15,
-      "relevant_pct": 2.5
     },
     {
       "database": "streitkraefte_strategien",
